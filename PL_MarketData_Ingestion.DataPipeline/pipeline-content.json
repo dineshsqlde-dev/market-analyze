@@ -1,0 +1,48 @@
+{
+  "properties": {
+    "activities": [
+      {
+        "type": "TridentNotebook",
+        "typeProperties": {
+          "notebookId": "c0d94e99-e53d-9369-439e-c4078f5c8253",
+          "workspaceId": "00000000-0000-0000-0000-000000000000",
+          "parameters": {
+            "MARKET_FILTER": {
+              "value": "ALL",
+              "type": "string"
+            },
+            "FULL_REFRESH": {
+              "value": "False",
+              "type": "bool"
+            },
+            "HISTORY_START": {
+              "value": "2016-01-01",
+              "type": "string"
+            },
+            "LOOKBACK_DAYS": {
+              "value": "30",
+              "type": "int"
+            },
+            "MAX_RETRIES": {
+              "value": "3",
+              "type": "int"
+            },
+            "FAIL_ON_ERROR": {
+              "value": "True",
+              "type": "bool"
+            }
+          }
+        },
+        "policy": {
+          "timeout": "0.12:00:00",
+          "retry": 0,
+          "retryIntervalInSeconds": 30,
+          "secureInput": false,
+          "secureOutput": false
+        },
+        "name": "Ingest Market Data",
+        "dependsOn": []
+      }
+    ]
+  }
+}
